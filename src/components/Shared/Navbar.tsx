@@ -188,7 +188,7 @@ const Navbar = () => {
       {/* Hamburger Button - Top Left */}
       <button
         onClick={openMenu}
-        className="fixed top-6 left-6 z-50 flex flex-col items-center justify-center w-12 h-12 gap-1.5 bg-white/10 backdrop-blur-sm rounded-full border border-white/20 transition-all duration-300 hover:bg-white/20 hover:scale-105 group"
+        className="fixed top-6 left-6 z-50 flex flex-col items-center justify-center w-12 h-12 gap-1.5 bg-red-500/10 backdrop-blur-sm rounded-full border border-white/20 transition-all duration-300 hover:bg-white/20 hover:scale-105 group"
         aria-label="Open menu"
       >
         <span className="block w-5 h-[1.5px] bg-white transition-all duration-300 group-hover:w-6" />
