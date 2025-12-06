@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import ProjectCard from "./ProjectCard";
+import Footer from "@/components/Shared/Footer";
 
 // Register ScrollTrigger plugin
 if (typeof window !== "undefined") {
@@ -387,6 +388,9 @@ const Projects = () => {
           </div>
         </div>
       </section>
+
+      {/* Footer */}
+      <Footer />
     </div>
   );
 };
