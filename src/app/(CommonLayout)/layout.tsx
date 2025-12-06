@@ -1,11 +1,12 @@
+import Navbar from "@/components/Shared/Navbar";
 import { ReactNode } from "react";
 
 const layout = ({ children }: { children: ReactNode }) => {
   return (
     <>
-      <h2>This is navbar</h2>
+      <Navbar />
       <main>{children}</main>
-      <h2>This is footer</h2>
+      {/* <h2>This is footer</h2> */}
     </>
   );
 };
